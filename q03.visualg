@@ -1,0 +1,16 @@
+algoritmo "questão03"
+//Fazer um programa que pergunte um valor em Dólares e apresente o equivalente em Reais. Considere U$1,00 =
+//R$3,80.
+
+var
+dolar, rs, : real
+
+inicio
+
+escreval ("Quantos dólares você tem?")
+leia (dolar)
+
+rs <- dolar * 3.80
+escreval("U$ " + dolar + "= R$"+ rs)
+
+fimalgoritmo

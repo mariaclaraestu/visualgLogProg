@@ -1,0 +1,17 @@
+algoritmo "questão04"
+//Fazer um programa que pergunte um número inteiro e apresente o seu antecessor e seu sucessor.
+
+var
+inte, ante, suce : inteiro
+
+inicio
+escreval("Diga um número inteiro: ")
+leia(inte) 
+ 
+ ante <- inte - 1
+ escreval ("Numero antecessor é: " ante) 
+
+ suce <- inte + 1
+ escreval ("Numero sucessor é: " suce) 
+
+fimalgoritmo

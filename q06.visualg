@@ -1,0 +1,20 @@
+algoritmo "questão06"
+
+
+var
+fire, cels : real
+
+
+inicio
+escreval("Informe a temperatura em graus Fahrenheit: ")
+leia(fire)
+
+cels <- (fire – 32)*(5/9)
+
+escreval("temperatura em graus Fahrenheit:", fire, "temperatura em graus Celsius:", cels )
+
+
+
+
+
+fimalgoritmo

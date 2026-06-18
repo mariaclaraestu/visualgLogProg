@@ -1,0 +1,20 @@
+algoritmo "questao08"
+
+var
+
+qtlitros, dist, consum :real
+
+inicio
+
+escreval("Informe a distância pecorrida: ")
+leia(dist)
+escreval("distancia: ",dist, ".")
+escreval("Informe o consumo medio do automóvel em: ")
+leia(consum)
+escreval("consumo:",consum, "." )
+
+qtlitros <- dist / consum
+
+escreval("A quantidade de litros gasto será: ",qtlitros, ".")
+
+fimalgoritmo

@@ -1,0 +1,19 @@
+algoritmo "questão05"
+//Fazer um programa que pergunte o salário de um funcionário e apresente este salário com um aumento de 15%.
+
+var
+salario, aumento, soma: real
+
+
+inicio
+
+escreval("Informe seu salário:")
+leia (salario)
+
+
+aumento <- salario * 15/100
+soma <- salario + aumento
+
+escreval("Seu salário com o aumento é: " soma)
+
+fimalgoritmo
